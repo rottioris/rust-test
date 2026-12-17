@@ -1,0 +1,60 @@
+# Rust
+target/
+src-tauri/target/
+**/*.rs.bk
+Cargo.lock.bak
+
+# Node / frontend
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Tauri
+src-tauri/gen/
+.tauri/
+src-tauri/.tauri/
+
+# Datos locales y secretos
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.key
+*.pem
+*.p12
+*.pfx
+.env
+.env.*
+secrets/
+fixtures/private/
+fixtures/real/
+backups/
+exports/
+logs/
+*.log
+
+# Claude / agentes
+CLAUDE.local.md
+.claude/settings.local.json
+.claude/cache/
+
+# Tests y cobertura
+coverage/
+playwright-report/
+test-results/
+blob-report/
+.nyc_output/
+
+# SO / editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*~
