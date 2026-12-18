@@ -1,0 +1,9 @@
+[package]
+name = "notas"
+version = "0.1.0"
+edition = "2024"
+authors = ["Ori"]
+description = "Notas - Local-first encrypted notes application"
+
+[dependencies]
+notas-backend = { path = "src-tauri" }

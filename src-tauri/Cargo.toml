@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Notas Tauri 2 Backend"
 authors = ["Ori"]
 edition = "2024"
-rust-version = "1.80"
+rust-version = "1.85"
 
 [lib]
 name = "notas_lib"
@@ -30,7 +30,7 @@ image = { version = "0.25", default-features = false, features = ["png", "jpeg"]
 cpal = "0.15"
 rodio = "0.19"
 reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"], optional = true }
-time = { version = "0.3", features = ["serde", "formatting", "parsing"]}
+time = { version = "0.3", features = ["serde", "formatting", "parsing"] }
 sha2 = "0.10"
 ring = "0.17"
 hex = "0.4"
